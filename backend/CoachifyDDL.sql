@@ -56,7 +56,7 @@ create table if not exists entrenador (
     foreign key (id_usuario) references usuario(id_usuario)
 );
 
-create table entrenador_modalidad (
+create table if not exists entrenador_modalidad (
     id_entrenador integer not null,
     id_modalidad integer not null,
     primary key (id_entrenador,id_modalidad),
